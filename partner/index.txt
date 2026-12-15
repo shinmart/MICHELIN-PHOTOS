@@ -20,3 +20,20 @@ MICHELIN PRIMACY 3.png
 MICHELIN PRIMACY 4.png
 MICHELIN PRIMACY 5.png
 MICHELIN PRIMACY ALL SEASON.png
+cloudinary/PROFILE_QUAD-10_mxhnb4.png
+cloudinary/PROFILE_QUAD-11_qxeyjg.png
+cloudinary/PROFILE_QUAD-2_ob6e7z.png
+cloudinary/PROFILE_QUAD-2_qai6em.png
+cloudinary/PROFILE_QUAD-3_f9giem.png
+cloudinary/PROFILE_QUAD-3_lru7wv.png
+cloudinary/PROFILE_QUAD-3_n4aplh.png
+cloudinary/PROFILE_QUAD-4_cpiog4.png
+cloudinary/PROFILE_QUAD-4_d790kh.png
+cloudinary/PROFILE_QUAD-5_oh5ww7.png
+cloudinary/PROFILE_QUAD-6_fzyd2c.png
+cloudinary/PROFILE_QUAD-6_sze2zt.png
+cloudinary/PROFILE_QUAD-7_xbl731.png
+cloudinary/PROFILE_QUAD-8_aqrone.png
+cloudinary/PROFILE_QUAD-9_gr1drz.png
+cloudinary/PROFILE_QUAD-9_htgsho.png
+cloudinary/PROFILE_QUAD_r5gj1d.png
